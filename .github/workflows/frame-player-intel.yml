@@ -6,6 +6,8 @@
 name: Frame Player for Intel Mac
 
 on:
+  push:
+    branches: [intel-mac]
   workflow_dispatch:
     inputs:
       ref:
